@@ -1,3 +1,5 @@
+
+
 # Bookish App 📚
 
 ![Bookish App Banner](https://github.com/FlutterSmith/bookish_app/blob/main/assets/images/58dbed6843a651d0285185b4a22e1070.png?raw=true)
@@ -30,6 +32,7 @@ To get started with Bookish App, follow these steps:
 1. **Clone the repository**:
    ```bash
    git clone https://github.com/FlutterSmith/bookish_app.git
+   ```
 
 Contributing
 We welcome contributions to the Bookish App! If you’d like to contribute, please fork the repository and submit a pull request. For detailed contribution guidelines, refer to CONTRIBUTING.md.
